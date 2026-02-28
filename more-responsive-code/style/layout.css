@@ -1,0 +1,54 @@
+.container>*{
+            border: 3px solid gold;
+            background-color: blanchedalmond;
+            padding: 30px;
+        }
+header{
+    grid-area: header;
+}       
+nav{
+    grid-area: navber;
+}
+main{
+    grid-area: main;
+}
+#sidebar {
+    grid-area: sidebar;
+}
+#advertising{
+    grid-area: advertising;
+}
+footer{
+    grid-area: footer;
+}
+.container{
+    display: grid;
+    gap: 20px;
+    grid-template-areas:
+        "header header header header"
+        "navber main main sidebar"
+        "navber main main advertising"
+        "navber footer footer advertising"
+}
+
+@media screen and (max-width:576px) {
+    .container{
+
+        grid-template-areas:
+            "header header"
+            "navber navber"
+            "main main"
+            "sidebar advertising"
+            "footer footer"
+    }
+}
+@media screen and (min-width:576px) and (max-width:992px) {
+    .container{
+
+        grid-template-areas:
+            "header header header"
+            "navber navber navber"
+            "sidebar main advertising"
+            "footer footer footer"
+    }
+}
